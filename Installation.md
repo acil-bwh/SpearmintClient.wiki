@@ -1,0 +1,21 @@
+SpearmintClient is a light front-end to execute Spearmint locally or on a server and report the summary results on a SpearmintServer.
+
+In order to run spearmint locally (this option is preferred if you plan to run parallel Spearmint Experimient), you need to have a local spearmint installation.
+
+## Installing Spearmint locally
+
+1. Make sure that spearmint is not installed
+`sudo pip uninstall spearmint`
+
+2. Install spearmint
+sudo pip install git+http://github.com/acil-bwh/Spearmint.git@develop
+
+3. Update the mongoDB server URI by setting up the DB_ADDRESS constant in spearmint/__init__.py 
+
+## Example
+
+To run spearmint algorithm locally, you can specify additional option ‘run_mode’ while creating Experiment, for example:
+
+scientist = SpearmintClient.Experiment(name="branin_tuner",
+                                       access_token=access_token,
+                                       run_mode='local') # default run_mode = ‘web’ if not specified

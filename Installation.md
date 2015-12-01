@@ -26,4 +26,4 @@ To run spearmint algorithm locally, you can specify additional option ‘run_mod
 
 ``scientist = SpearmintClient.Experiment(name="branin_tuner",access_token=access_token, run_mode='local') # default run_mode = ‘local’ if not specified``
 
-You can find more details in 
+You can find more details about this example [here](https://github.com/acil-bwh/SpearmintClient/blob/master/tune_branin_example.py) 

@@ -24,4 +24,6 @@ In order to run spearmint locally (this option is preferred if you plan to run p
 
 To run spearmint algorithm locally, you can specify additional option ‘run_mode’ while creating Experiment, for example:
 
-``scientist = SpearmintClient.Experiment(name="branin_tuner",access_token=access_token, run_mode='local') # default run_mode = ‘web’ if not specified``
+``scientist = SpearmintClient.Experiment(name="branin_tuner",access_token=access_token, run_mode='local') # default run_mode = ‘local’ if not specified``
+
+You can find more details in 

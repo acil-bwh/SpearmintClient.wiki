@@ -12,9 +12,9 @@ In order to run spearmint locally (this option is preferred if you plan to run p
 
 3. Update the mongoDB server URI by setting up the DB_ADDRESS constant in spearmint/__init__.py 
 
-* The mongoDB server @ spmint.airwayinspector.org is: 
+   The mongoDB server offered by our online web service is: 
 
-``DB_ADDRESS = 'spmint.airwayinspector.org:27017'``
+          ``DB_ADDRESS = 'spmint.airwayinspector.org:27017'``
 
 4. Install SpearmintClient
 

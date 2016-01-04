@@ -14,7 +14,7 @@ In order to run spearmint locally (this option is preferred if you plan to run p
 
    The mongoDB server offered by our online web service is: 
 
-         DB_ADDRESS = 'spmint.airwayinspector.org:27017'
+         DB_ADDRESS = 'spmint.chestimagingplatform.org:27017'
 
 4. Install SpearmintClient
 

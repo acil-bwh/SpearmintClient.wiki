@@ -8,7 +8,7 @@ In order to run spearmint locally (this option is preferred if you plan to run p
 `sudo pip uninstall spearmint`
 
 2. Install spearmint
-`sudo pip install git+http://github.com/acil-bwh/Spearmint.git@develop`
+`sudo pip install git+https://github.com/acil-bwh/Spearmint.git@develop`
 
 3. Update the mongoDB server URI by setting up the DB_ADDRESS constant in spearmint/__init__.py 
 
@@ -18,7 +18,7 @@ In order to run spearmint locally (this option is preferred if you plan to run p
 
 4. Install SpearmintClient
 
-``sudo pip install git+http://github.com/acil-bwh/SpearmintClient.git``
+``sudo pip install git+https://github.com/acil-bwh/SpearmintClient.git``
 
 ## Example
 

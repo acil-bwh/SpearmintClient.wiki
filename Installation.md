@@ -10,13 +10,7 @@ In order to run spearmint locally (this option is preferred if you plan to run p
 2. Install spearmint
 `sudo pip install git+https://github.com/acil-bwh/Spearmint.git@develop`
 
-3. Update the mongoDB server URI by setting up the DB_ADDRESS constant in spearmint/__init__.py 
-
-   The mongoDB server offered by our online web service is: 
-
-         DB_ADDRESS = 'spmint.chestimagingplatform.org:27017'
-
-4. Install SpearmintClient
+3. Install SpearmintClient
 
 ``sudo pip install git+https://github.com/acil-bwh/SpearmintClient.git``
 

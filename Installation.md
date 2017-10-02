@@ -8,11 +8,11 @@ In order to run spearmint locally (this option is preferred if you plan to run p
 `sudo pip uninstall spearmint`
 
 2. Install spearmint
-`sudo pip install git+https://github.com/acil-bwh/Spearmint.git@develop`
+`pip install git+https://github.com/acil-bwh/Spearmint.git@develop`
 
 3. Install SpearmintClient
 
-``sudo pip install git+https://github.com/acil-bwh/SpearmintClient.git``
+``pip install git+https://github.com/acil-bwh/SpearmintClient.git``
 
 ## Example
 

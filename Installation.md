@@ -2,6 +2,9 @@ SpearmintClient is a light front-end to execute Spearmint locally or on a server
 
 In order to run spearmint locally (this option is preferred if you plan to run parallel Spearmint Experimient), you need to have a local spearmint installation.
 
+## Requirements
+MongoDB <= 3.13.0
+
 ## Installing Spearmint locally
 
 1. Make sure that spearmint is not installed
